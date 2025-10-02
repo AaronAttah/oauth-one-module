@@ -46,3 +46,8 @@ root
 2. Update or add tests for each feature/bug fix.
 3. Ensure lint/test suites pass before submitting PRs.
 4. Document non-trivial changes in CHANGELOG or README.
+5. Raise a PR against the  contribution branch.
+6. Merge to contribution branch after review and approval by maintainers.
+
+
+#Jooooolahh!
