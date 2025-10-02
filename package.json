@@ -1,0 +1,57 @@
+{
+  "name": "oauth-one-module",
+  "version": "1.0.0",
+  "type": "module",
+  "authors": {
+    "principal": "Attah Ojima Aaron"
+  
+  },
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js",
+      "require": "./dist/index.cjs"
+    }
+  },
+  "main": "dist/index.cjs",
+  "module": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "build": "tsup",
+    "dev": "nodemon src/index.js",
+    "lint": "eslint . --ext .ts",
+    "test": "cross-env NODE_OPTIONS=\"--experimental-vm-modules\" jest",
+    "test:watch": "npm run test -- --watch",
+    "typecheck": "tsc --noEmit"
+  },
+  "keywords": [
+    "oauth",
+    "oauth1",
+    "authorization",
+    "signature",
+    "nodejs",
+    "typescript"
+  ],
+  "author": "Attah Ojima Aaron",
+  "license": "ISC",
+  "description": "Fully featured OAuth 1.0 client with HMAC, RSA, and PLAINTEXT signing support.",
+  "devDependencies": {
+    "@types/jest": "^29.5.14",
+    "@types/node": "^20.19.17",
+    "@typescript-eslint/eslint-plugin": "^8.44.1",
+    "@typescript-eslint/parser": "^8.44.1",
+    "cross-env": "^10.0.0",
+    "eslint": "^9.36.0",
+    "jest": "^29.7.0",
+    "ts-jest": "^29.4.4",
+    "ts-node": "^10.9.2",
+    "tsup": "^8.5.0",
+    "typescript": "^5.9.2"
+  },
+  "dependencies": {
+    "nodemon": "^3.1.10"
+  }
+}
